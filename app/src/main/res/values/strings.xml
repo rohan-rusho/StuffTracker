@@ -1,0 +1,43 @@
+<resources>
+    <string name="app_name">StuffTracker</string>
+    <string name="title_items">Items</string>
+    <string name="title_history">History</string>
+    <string name="title_favourites">Favourites</string>
+    <string name="title_settings">Settings</string>
+    <string name="title_add_item">Add New Item</string>
+    <string name="title_item_detail">Item Details</string>
+    <string name="title_edit_item">Edit Item</string>
+
+    <string name="hint_item_name">e.g. Passport, Charger, Keys</string>
+    <string name="hint_location">e.g. Top drawer, Wardrobe shelf 2</string>
+    <string name="hint_note">Any extra details&#8230;</string>
+
+    <string name="label_item_name">📦 Item Name</string>
+    <string name="label_location">📍 Location</string>
+    <string name="label_category">🏷️ Category</string>
+    <string name="label_note">📝 Note</string>
+
+    <string name="btn_save">Save Item</string>
+    <string name="btn_update">Update Item</string>
+    <string name="btn_favourite">⭐ Add to Favourites</string>
+    <string name="btn_favourited">★ Favourited</string>
+
+    <string name="msg_saved">Item saved successfully! ✅</string>
+    <string name="msg_updated">Item updated successfully ✅</string>
+    <string name="msg_deleted">Item deleted 🗑️</string>
+    <string name="msg_added_fav">Added to Favourites ⭐</string>
+    <string name="msg_removed_fav">Removed from Favourites</string>
+    <string name="msg_fill_fields">Please fill all required fields</string>
+    <string name="msg_clear_all">All items cleared 🗑️</string>
+    <string name="msg_clear_history">History cleared</string>
+
+    <string-array name="categories">
+        <item>Electronics</item>
+        <item>Documents</item>
+        <item>Clothing</item>
+        <item>Kitchen</item>
+        <item>Tools</item>
+        <item>Medicine</item>
+        <item>Other</item>
+    </string-array>
+</resources>
